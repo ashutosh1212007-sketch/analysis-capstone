@@ -105,3 +105,4 @@ A regional courier depot must dispatch a single delivery vehicle with a strict w
    * [x] Complete source code (`courier_capstone.py`)
    * [x] Benchmark visualization script (`generate_runtime_chart.py`) and chart (`assets/runtime_chart.png`)
    * [ ] Add a screenshot of your terminal execution output as `assets/terminal_trace.png`
+<img width="1861" height="1078" alt="Screenshot 2026-12-04 233006" src="https://github.com/user-attachments/assets/912ae83f-ca81-4e0a-85a8-f4de14379228" />
